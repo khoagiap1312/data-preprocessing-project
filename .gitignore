@@ -1,0 +1,24 @@
+# Jupyter Book / MyST build outputs
+_build/
+
+# Raw & processed datasets and local NLP caches (downloaded via src/data_loader.py)
+*.csv
+data/raw/
+data/processed/
+data/nltk_data/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Local tooling & OS files
+.agent/
+.DS_Store
+Thumbs.db

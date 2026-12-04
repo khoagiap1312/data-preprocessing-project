@@ -1,0 +1,28 @@
+version: 1
+project:
+  title: Đồ án Tiền xử lý Dữ liệu
+  subtitle: Phân tích thống kê, thiết kế pipeline và đánh giá tác động định lượng
+  description: >-
+    Đồ án môn Tiền xử lý dữ liệu (Bộ môn Khoa học Máy tính, MSSV 24127186):
+    EDA chuyên sâu và pipeline tiền xử lý có kiểm soát cho dữ liệu dạng bảng
+    (Credit Card Fraud Detection) và dữ liệu văn bản (IMDB 50K Movie Reviews).
+  authors:
+    - name: Sinh viên Giáp Đăng Khoa MSSV 24127186
+  github: https://github.com/khoagiap1312/data-preprocessing-project
+  toc:
+    - file: index.md
+    - title: Phần (a) — Dữ liệu dạng bảng
+      children:
+        - file: 01_EDA_tabular.ipynb
+        - file: 02_preprocessing_tabular.ipynb
+    - title: Phần (b) — Dữ liệu văn bản
+      children:
+        - file: 03_EDA_text.ipynb
+        - file: 04_preprocessing_text.ipynb
+    - file: report.md
+site:
+  template: book-theme
+  options:
+    folders: true
+    hide_toc: false
+    hide_outline: false

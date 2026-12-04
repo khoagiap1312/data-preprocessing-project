@@ -1,0 +1,4 @@
+*.csv
+raw/
+processed/
+nltk_data/
