@@ -4,7 +4,7 @@
 
 - **Họ và tên:** Giáp Đăng Khoa
 - **MSSV:** `24127186`
-- **Học phần:** Tiền xử lý dữ liệu — Bộ môn Khoa học Máy tính
+- **Học phần:** Khai thác dữ liệu và ứng dụng
 - **Repository:** https://github.com/khoagiap1312/data-preprocessing-project
 - **Jupyter Book (GitHub Pages):** https://khoagiap1312.github.io/data-preprocessing-project/
 
